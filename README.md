@@ -6,10 +6,6 @@ Computer Engineering Student • Full Stack Developer • AI Explorer
 
 Building modern applications, exploring new technologies, and turning ideas into reality.
 
-<br/>
-<a href="https://portfolio1-skt1.vercel.app/">
-<img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
 </div>
 
 ⸻
