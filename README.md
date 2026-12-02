@@ -1,16 +1,16 @@
 <div align="center">
 
-</>
-
-❮   PRINCE PATEL   ❯
+❮ PRINCE PATEL ❯
 
 Computer Engineering Student • Full Stack Developer • AI Explorer
 
 Building modern applications, exploring new technologies, and turning ideas into reality.
 
 <br/>
+<a href="https://portfolio1-skt1.vercel.app/">
+<img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 </div>
-<br/>
 
 ⸻
 
@@ -21,8 +21,6 @@ ABOUT ME
 * 🤖 Exploring Artificial Intelligence, LLMs & AI-powered applications
 * 🚀 Passionate about building useful digital experiences
 * 🧠 Always learning, experimenting, and improving
-
-<br/>
 
 ⸻
 
@@ -50,29 +48,23 @@ LANGUAGES & TOOLS
 </td>
 </tr>
 </table>
-<br/>
 
 ⸻
 
 CURRENT FOCUS
 
-01  Full Stack Development <br/>
-02  Data Structures & Algorithms <br/>
-03  Artificial Intelligence & LLMs <br/>
-04  Backend Development<br/>
-05  Software Engineering 
-<br/>
-
-
-
-
+1. Full Stack Development
+2. Data Structures & Algorithms
+3. Artificial Intelligence & LLMs
+4. Backend Development
+5. Software Engineering
 
 ⸻
 
 🌐 PORTFOLIO
 
 <div align="center">
-<a href="https://prince94-p.github.io/portfolio1/">
+<a href="https://portfolio1-skt1.vercel.app/">
 <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-000000?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
@@ -86,6 +78,6 @@ Explore my work, skills, and developer journey.
 
 BUILD • LEARN • INNOVATE
 
-Thanks for visiting my profile!
+Thanks for visiting my profile! 🚀
 
 </div>
